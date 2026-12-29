@@ -1,6 +1,6 @@
-AI Data Centre Energy & Financial Performance Analysis
+#AI Data Centre Energy & Financial Performance Analysis
 
- Project Description
+ ##Project Description
 
 This project analyses the energy and financial performance of six AI data centres using a dataset of 1,000 records.
 
